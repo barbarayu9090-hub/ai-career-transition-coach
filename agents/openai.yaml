@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI转岗方向匹配器-搞一神"
+  short_description: "@搞一神 研发的轻量AI转岗匹配与真实职位推荐工具"
+  default_prompt: "使用 $ai-career-transition-coach，先用轻量访谈了解我，再直接连接当前登录的 BOSS 或核验公开职位，匹配 3 个方向、推荐 3–5 个真实岗位并生成 HTML 报告。"
